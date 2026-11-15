@@ -358,4 +358,4 @@ Specific API routes, HTTP methods, request parameters, and response structures s
 
 ---
 
-*Backend component of the Micro-Task and Earning Platform – Junior MERN Stack Developer assessment project.*
+*Backend component of coincrafter  – Junior MERN Stack Developer assessment project.*
