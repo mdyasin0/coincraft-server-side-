@@ -11,7 +11,7 @@ A RESTful backend application for a Micro-Task and Earning Platform, built with 
 
 ## 1. Project Overview
 
-The Micro-Task and Earning Platform connects Buyers who create small tasks with Workers who complete those tasks in exchange for virtual coins.
+coincrafter connects Buyers who create small tasks with Workers who complete those tasks in exchange for virtual coins.
 
 The backend provides the core business logic and data management capabilities required to operate the platform. It handles user information, task creation, submission processing, coin balance management, payment records, withdrawal requests, and administrative operations.
 
